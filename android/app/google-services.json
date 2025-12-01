@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828162273796",
+    "project_id": "hobbyhub-effa3",
+    "storage_bucket": "hobbyhub-effa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828162273796:android:8e853a81f9d3a4ab0afb51",
+        "android_client_info": {
+          "package_name": "com.example.hobbyhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2X45D2rru3AdaDwclAR3205xu3eY_a4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
